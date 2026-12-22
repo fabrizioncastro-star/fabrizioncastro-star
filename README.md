@@ -15,7 +15,7 @@
 | [Asistente de recibos](https://github.com/fabrizioncastro-star/asistente-recibos-movistar) | Explica por WhatsApp y web por qué cambió un recibo | Node.js, MySQL, Claude |
 | [Agente de IA para WhatsApp](https://github.com/fabrizioncastro-star/whatsapp-ai-agent) | Atiende clientes con una base de conocimiento propia | TypeScript, Claude, WhatsApp Cloud API |
 | [Audio y documentos a texto](https://github.com/fabrizioncastro-star/audio-docs-to-text) | Prepara reuniones y documentos para analizarlos con IA | Python, Whisper, FFmpeg |
-| [LiftUp](https://github.com/fabrizioncastro-star/LiftUp) | Red social fitness, proyecto universitario en equipo | React Native, TypeScript, MySQL |
+| [LiftUp](https://github.com/fabrizioncastro-star/LiftUp-App) | Red social fitness, con personaje e insignias en 3D | React Native, TypeScript, Node.js, MySQL, three.js |
 
 ## Tecnologías
 
